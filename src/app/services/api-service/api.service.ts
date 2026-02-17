@@ -19,9 +19,10 @@ export class ApiService {
     // .then(pokemon => pokemon.name);
 
     return this.http.get<any>(this.URL).pipe(
-      map(data => data.results),
-      map(results => results[0]),
-      map(pokemon => pokemon.name))
+      map(data => data.results)
+      // map(results => results[0]),
+      // map(pokemon => pokemon.name))
+      )
 
   }
 }
